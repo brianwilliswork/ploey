@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "wouter";
 import { Shield, Menu, X, Phone } from "lucide-react";
+import WhatsAppButton from "./WhatsAppButton";
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -102,6 +103,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <main className="flex-1 w-full pt-16 sm:pt-20">
         {children}
       </main>
+
+      <WhatsAppButton />
 
       <footer className="bg-black border-t-8 border-primary py-10 sm:py-12 relative overflow-hidden">
         <div className="absolute inset-0 halftone-bg opacity-20 pointer-events-none"></div>
