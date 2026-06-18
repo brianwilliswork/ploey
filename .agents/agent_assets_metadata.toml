@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "GyC2xGTKKQvMnaKnznvce"
+uri = "file://artifacts/ploey/public/hero-bg.png"
+type = "image"
+title = "Hero surveillance tech background"
+
+[[generated]]
+id = "XE-SyuJt9tc5mJN-ujIrJ"
+uri = "file://artifacts/ploey/public/access-control.png"
+type = "image"
+title = "Access control panel"
+
+[[generated]]
+id = "a9-g6Bee5HQu1X43IrGcI"
+uri = "file://artifacts/ploey/public/alarm-system.png"
+type = "image"
+title = "Alarm system hub"
